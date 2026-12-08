@@ -36,7 +36,7 @@
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [ZetaMat-AI/matsci-viz-kit](https://github.com/ZetaMat-AI/matsci-viz-kit) | High-performance scientific visualization toolkit for electronic/phonon band & DOS, mechanical polar, optical spectra, and 2D/3D phase diagrams | React, Plotly.js, Three.js, TypeScript |
+| [ZetaMat-AI/matsci-plot-kit](https://github.com/ZetaMat-AI/matsci-plot-kit) | High-performance scientific visualization toolkit for electronic/phonon band & DOS, mechanical polar, optical spectra, and 2D/3D phase diagrams | React, Plotly.js, Three.js, TypeScript |
 | [ZetaMat-AI/matsci-crystal-viewer-kit](https://github.com/ZetaMat-AI/matsci-crystal-viewer-kit) | Production-oriented, extensible 3D crystal structure viewer for materials applications | React, Three.js, TypeScript |
 | [ZetaMat-AI/matsci-search-periodic-kit](https://github.com/ZetaMat-AI/matsci-search-periodic-kit) | Search and interactive periodic-table toolkit for materials discovery workflows | React, TypeScript |
 | [matsci-ui](https://github.com/HyaCiovo/matsci-ui) | Reusable React UI components for materials-science applications | React, TypeScript |
